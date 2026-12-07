@@ -18,12 +18,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- EmbroBooks is temporarily hidden; uncomment to list it again.
   <url>
     <loc>https://sorathsoftware.com/embrobooks.html</loc>
     <lastmod>2026-11-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  -->
   <url>
     <loc>https://sorathsoftware.com/pricing.html</loc>
     <lastmod>2026-09-03</lastmod>

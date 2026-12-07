@@ -11,6 +11,8 @@ a { color: #F5891F; text-decoration: none; }
 a:hover { color: #E07B12; }
 img { max-width: 100%; }
 button { font-family: inherit; }
+/* The hidden attribute must win over menu/footer rules that set display on links. */
+[hidden] { display: none !important; }
 
 /* Headings carry a class that sets their own type + spacing, so drop the UA
    margins. :where() keeps this at single-class specificity, so any class rule
@@ -484,6 +486,8 @@ button { font-family: inherit; }
 .compare-table-wrap td.yes { text-align: center; color: #1C9E5A; font-weight: 700; }
 .compare-table-wrap td.no { text-align: center; color: #C9D3E3; }
 .compare-table-wrap td.standout { color: #F5891F; }
+/* EmbroBooks is temporarily hidden: drop the hide-col-4 class on the table to bring its column back. */
+.compare-table-wrap table.hide-col-4 td:nth-child(4) { display: none; }
 
 /* ===== Support: contact options ===== */
 .contact-section { padding: 24px 48px 72px; background: #fff; }
